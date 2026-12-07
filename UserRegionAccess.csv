@@ -1,0 +1,10 @@
+UserEmail,RegionID
+analyst.west@example.com,1
+analyst.north@example.com,2
+analyst.south@example.com,3
+analyst.east@example.com,4
+manager@example.com,1
+manager@example.com,2
+manager@example.com,3
+manager@example.com,4
+manager@example.com,5
